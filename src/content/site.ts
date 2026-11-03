@@ -30,13 +30,13 @@ export const SITE_URL = "https://latmontecinos.vercel.app";
 export const profile = {
   name: "Alejandro Tintaya Montecinos",
   role: {
-    es: "Desarrollador de aplicaciones web, blockchain e IA",
-    en: "Web, Blockchain & AI Application Developer",
+    es: "Desarrollo web · blockchain e IA aplicada",
+    en: "Web development · blockchain and applied AI",
   } satisfies T,
   location: both("La Paz, Bolivia"),
   tagline: {
-    es: "Construyo aplicaciones web completas, de la pantalla a la base de datos: plataformas, bots, herramientas con inteligencia artificial y proyectos con pagos y activos digitales.",
-    en: "I build complete web applications, from the screen to the database: platforms, bots, AI-powered tools and projects with payments and digital assets.",
+    es: "Construyo sitios y herramientas web, bots de Telegram e integraciones con APIs. También exploro blockchain e inteligencia artificial a través de proyectos propios y colaborativos.",
+    en: "I build websites, web tools, Telegram bots and API integrations. I also explore blockchain and AI through personal and collaborative projects.",
   } satisfies T,
   email: "latmontecinos@gmail.com",
 };
@@ -76,40 +76,36 @@ export const contactIntents: { label: T; message: T }[] = [
 ];
 
 export const about: T = {
-  es: `Construyo productos web de punta a punta: interfaz con React y Next.js, backend con Node y una base de datos detrás. Hago tanto apps convencionales (sitios, paneles, bots, herramientas internas) como proyectos sobre blockchain (pagos en cripto, tokens, contratos). También integro inteligencia artificial cuando ahorra trabajo real. La base técnica es la misma; lo que cambia es el problema que resuelve.
+  es: `Trabajo con React, Next.js y Node.js en sitios, herramientas de consulta y automatizaciones. Parte de estos proyectos nace de necesidades que encuentro en el uso de cripto y DeFi y en mi trabajo con comunidades.
 
-Mi terreno fuerte es cripto. Llevo años ahí, la mayor parte como usuario metido en EVM todos los días: DeFi, airdrops, trading. Hace unos meses empecé a construir mis propias herramientas — screeners, bots y contratos — casi siempre en comunidad.
+En 2026 completé el programa de builders de Stellar Elite Bolivia. Trabajé en prototipos sobre Stellar y participé con mi equipo en Kosmovia. Sigo aprendiendo sobre Stellar y Soroban a partir de esas experiencias.
 
-Construyo con vibe coding: me apoyo en IA para escribir el código. Lo que pongo yo es el criterio — años operando y moviéndome en comunidad me dicen qué hace falta de verdad, y por eso lo que sale termina siendo útil y enfocado en mi trabajo, no una demo más.
+Me apoyo en herramientas de IA para escribir y revisar código. Mi trabajo incluye definir qué construir, integrar las piezas y comprobar el resultado. Algunos experimentos con bots, análisis de mercados e IA siguen siendo privados y están en exploración.
 
-Hoy también construyo sobre Stellar: como builder de Stellar Elite Bolivia desarrollo proyectos en su red, uno de ellos con mi equipo.
+Soy parte del core team de Ethereum Bolivia desde 2023. También comparto contenido educativo y doy talleres y charlas sobre DeFi e IA aplicada.`,
+  en: `I work with React, Next.js and Node.js on websites, data tools and automation. Some projects come from needs I encounter while using crypto and DeFi and working with communities.
 
-Soy parte del core team de Ethereum Bolivia desde 2023, doy talleres sobre finanzas descentralizadas y charlas universitarias sobre DeFi e IA aplicada.`,
-  en: `I build web products end to end: the interface with React and Next.js, the backend with Node and a database behind it. I do both conventional apps (websites, dashboards, bots, internal tools) and blockchain projects (crypto payments, tokens, contracts). I also build in AI when it saves real work. The technical foundation is the same; what changes is the problem it solves.
+In 2026 I completed the Stellar Elite Bolivia builder program. I worked on Stellar prototypes and contributed to Kosmovia with my team. I continue learning about Stellar and Soroban through those experiences.
 
-Crypto is where I go deep. Years in it, mostly as a heavy day-to-day EVM user: DeFi, airdrops, trading. A few months ago I started building my own tools — screeners, bots and contracts — mostly in community.
+I use AI tools to help write and review code. My work includes deciding what to build, connecting the pieces and checking the result. Some experiments with bots, market analysis and AI remain private and exploratory.
 
-I build with vibe coding: I lean on AI to write the code. What I bring is the judgment — years trading and moving in community tell me what is actually needed, which is why what comes out is useful and aimed at my own work rather than one more demo.
-
-Today I also build on Stellar: as a Stellar Elite Bolivia builder I'm developing projects on its network, one of them with my team.
-
-I've been on the Ethereum Bolivia core team since 2023, I run workshops on decentralized finance and give university talks on DeFi and applied AI.`,
+I've been part of the Ethereum Bolivia core team since 2023. I also share educational content and give workshops and talks on DeFi and applied AI.`,
 };
 
 export const projects: Project[] = [
   {
-    name: "aexbitrage",
-    live: true,
+    name: "Aexbitrage",
+    status: { es: "Demo temporalmente pausada", en: "Demo temporarily paused" },
     summary: {
-      es: "Comparador de costo real y screener de arbitraje delta-neutral para 14 exchanges de perpetuos. Compara comisión, slippage y funding en vivo sobre 176 activos, incluidas acciones apalancadas.",
-      en: "Real-cost comparator and delta-neutral arbitrage screener across 14 perpetual futures exchanges. Compares fees, slippage and funding live over 176 assets, leveraged equities included.",
+      es: "Herramienta para comparar comisiones, slippage y funding entre exchanges de futuros perpetuos. La captura y el repositorio público muestran el proyecto mientras la demo está temporalmente pausada.",
+      en: "A tool for comparing fees, slippage and funding across perpetual futures exchanges. The screenshot and public repository document the project while the demo is temporarily paused.",
     },
     tags: ["TypeScript", "Next.js", "Tailwind"],
     image: {
       src: "/aexbitrage.png",
       alt: {
-        es: "Portada de Aexbitrage: comparador de comisión, slippage y funding en 14 exchanges de perpetuos.",
-        en: "Aexbitrage home page: comparator of fees, slippage and funding across 14 perpetual futures exchanges.",
+        es: "Captura de Aexbitrage: comparación de comisiones, slippage y funding.",
+        en: "Aexbitrage screenshot: comparison of fees, slippage and funding.",
       },
       width: 1280,
       height: 800,
@@ -125,22 +121,22 @@ export const projects: Project[] = [
       {
         heading: { es: "Lo más difícil", en: "The hard part" },
         body: {
-          es: "Que todo conectara. Catorce exchanges, cada uno con su API, su formato y sus límites — las llamadas fueron con diferencia lo más complicado: no es traer un dato, es traerlo de catorce fuentes distintas y que los números queden comparables entre sí. A partir de ahí fue iterar e iterar.",
-          en: "Getting everything to connect. Fourteen exchanges, each with its own API, format and limits — the calls were by far the hardest part: it isn't fetching one number, it's fetching it from fourteen different sources and leaving them comparable. From there it was iterate and iterate.",
+          es: "Integrar fuentes con APIs, formatos y límites distintos, y normalizar sus datos para poder compararlos. El proyecto me permitió practicar integración de servicios y tratamiento de errores.",
+          en: "Integrating sources with different APIs, formats and limits, and normalizing their data for comparison. The project gave me practice in service integration and error handling.",
         },
       },
       {
         heading: { es: "En qué quedó", en: "Where it stands" },
         body: {
-          es: "Lo uso todos los días. Encima construí un bot de Telegram, @Aex_Gold_Silver_bot, que vigila el ratio Oro/Plata con RSI en cuatro temporalidades y avisa solo cuando hay algo: así la comunidad recibe la señal sin tener que entrar a mirar.",
-          en: "I use it every day. On top of it I built a Telegram bot, @Aex_Gold_Silver_bot, that watches the gold/silver ratio with RSI across four timeframes and only pings when there is something: the community gets the signal without having to come and look.",
+          es: "El código público y una captura permiten revisar el trabajo. La demo está temporalmente pausada; no presento el proyecto como un servicio disponible mientras siga así.",
+          en: "The public code and a screenshot let visitors review the work. The demo is temporarily paused, so it is not presented as an available service while that remains the case.",
         },
       },
     ],
     links: [
       {
-        label: { es: "Ver en vivo", en: "View live" },
-        href: "https://aexbitrage.vercel.app",
+        label: { es: "Ver captura", en: "View screenshot" },
+        href: "/aexbitrage.png",
       },
       {
         label: both("GitHub"),
@@ -149,11 +145,22 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: "Ímpetu",
+    live: true,
+    status: { es: "Web publicada", en: "Published website" },
+    summary: {
+      es: "Sitio de productos de proteína vegetal con catálogo, recetas, calculadora de proteína e información de entregas. Los pedidos se coordinan por WhatsApp.",
+      en: "A plant-protein product website with a catalog, recipes, a protein calculator and delivery information. Orders are arranged through WhatsApp.",
+    },
+    tags: ["Next.js", "React", "Catálogo"],
+    links: [{ label: { es: "Ver sitio", en: "View website" }, href: "https://impetu-proteina-bol.vercel.app" }],
+  },
+  {
     name: "AexApuntes",
     live: true,
     summary: {
-      es: "Convierte videos de YouTube, archivos de video y transcripciones en apuntes de estudio con IA, exportables a HTML y PDF. Corre entero en el navegador con las claves gratis de cada usuario: sin servidor y sin costos.",
-      en: "Turns YouTube videos, video files and transcripts into AI study notes, exportable to HTML and PDF. It runs entirely in the browser on each user's free API keys: no server and no running costs.",
+      es: "Convierte videos y transcripciones en apuntes de estudio con IA, exportables a HTML y PDF. Funciona en el navegador con las claves de API de cada usuario y los límites del servicio que utilice.",
+      en: "Turns videos and transcripts into AI-assisted study notes with HTML and PDF export. It runs in the browser using each user's API keys, subject to their service limits.",
     },
     tags: ["JavaScript", "Gemini API", "ffmpeg.wasm"],
     links: [
@@ -167,8 +174,8 @@ export const projects: Project[] = [
     name: "AexBOB",
     live: true,
     summary: {
-      es: "Comparador en tiempo real del dólar digital (USD/USDT) a bolivianos. Reúne P2P, billeteras y remesas, calcula el precio efectivo con comisiones, lo compara con el tipo de cambio oficial del BCB y marca la mejor opción para comprar y para vender.",
-      en: "Real-time comparator for digital dollars (USD/USDT) to Bolivian bolivianos. It gathers P2P markets, wallets and remittances, works out the effective price after fees, compares it with the Central Bank's official rate and flags the best option to buy and to sell.",
+      es: "Comparador de cotizaciones de dólar digital a bolivianos. Reúne datos de plataformas, considera comisiones y muestra precios efectivos de compra y venta como referencia.",
+      en: "A comparator for digital-dollar exchange rates in Bolivian bolivianos. It brings together platform data, accounts for fees and displays indicative effective buy and sell prices.",
     },
     tags: ["TypeScript", "Next.js", "React"],
     links: [
@@ -179,49 +186,30 @@ export const projects: Project[] = [
     ],
   },
   {
-    name: "Aex Gold/Silver bot",
-    live: true,
-    // Sin "abre y cierra por su cuenta": el bot dejo de decirlo el 2026-09-10,
-    // sus entradas son un diario simulado, no operaciones reales.
+    name: "Exploraciones privadas",
+    status: { es: "En exploración", en: "Exploratory work" },
     summary: {
-      es: "Bot de Telegram que sigue el ratio Oro/Plata con RSI en 15m, 1h, 4h y 1d. Alerta ante terceros toques de zona clave, divergencias precio/RSI y confluencia entre temporalidades, y lleva un diario numerado de cada entrada.",
-      en: "Telegram bot tracking the gold/silver ratio with RSI on 15m, 1h, 4h and 1d. It alerts on third touches of key levels, price/RSI divergences and cross-timeframe confluence, and keeps a numbered journal of every entry.",
+      es: "Experimentos con bots de Telegram, automatización de análisis de mercados, herramientas con IA y prototipos blockchain. Son trabajos privados en distintas etapas de prueba.",
+      en: "Experiments with Telegram bots, automated market analysis, AI tools and blockchain prototypes. These are private projects at different stages of experimentation.",
     },
-    tags: ["TypeScript", "Node", "Telegraf"],
-    links: [
-      {
-        label: { es: "Abrir en Telegram", en: "Open in Telegram" },
-        href: "https://t.me/Aex_Gold_Silver_bot",
-      },
-    ],
+    tags: ["Automatización", "IA", "Prototipos"],
+    links: [],
   },
   {
     // Proyecto de equipo en Stellar Elite Bolivia; landing y repo ya son publicos.
     name: "Kosmovia",
-    status: { es: "En desarrollo", en: "In development" },
+    status: { es: "Proyecto de equipo · testnet", en: "Team project · testnet" },
     summary: {
-      es: "Red social para el ecosistema Stellar, construida con mi equipo en Stellar Elite Bolivia: comunidades, un muro y una billetera integrada. En desarrollo, sobre testnet.",
-      en: "A social network for the Stellar ecosystem, built with my team at Stellar Elite Bolivia: communities, a feed and a built-in wallet. In development, on testnet.",
+      es: "Proyecto colaborativo de comunidades, chat, wallet y pagos sobre Stellar. Participé en producto, integración de wallet y pagos y despliegues. La aplicación continúa en desarrollo sobre testnet.",
+      en: "A collaborative project combining communities, chat, a wallet and payments on Stellar. I contributed to product work, wallet and payment integration, and deployments. The app remains in development on testnet.",
     },
-    tags: ["Stellar", "Next.js", "Supabase"],
+    tags: ["Stellar", "Next.js", "Integraciones"],
     links: [
       {
         label: { es: "Ver sitio", en: "View site" },
         href: "https://kosmovia.vercel.app",
       },
     ],
-  },
-  {
-    // Solo el nombre y que esta en curso: el detalle se publica cuando se
-    // entregue, no antes.
-    name: "Pollar Pass",
-    status: { es: "En desarrollo", en: "In development" },
-    summary: {
-      es: "Proyecto en desarrollo sobre Stellar. Más detalles pronto.",
-      en: "A project in development on Stellar. More details soon.",
-    },
-    tags: ["Stellar", "TypeScript"],
-    links: [],
   },
   {
     name: "impetu-docs",
@@ -239,9 +227,6 @@ export const projects: Project[] = [
   },
 ];
 
-const liveCount = projects.filter((p) => p.live).length;
-const inDevelopmentCount = projects.filter((p) => p.status).length;
-
 /**
  * Cifras duras del hero. Dos reglas mandan.
  *
@@ -257,23 +242,23 @@ export const proof: { value: T; label: T; href?: string }[] = [
   {
     // Se cuenta solo sobre lo listado en Proyectos, para que se pueda
     // comprobar ahí mismo, y se calcula para que no quede desactualizado.
-    value: { es: `${liveCount} en vivo`, en: `${liveCount} live` },
+    value: { es: "Proyectos", en: "Projects" },
     label: {
-      es: `+${inDevelopmentCount} en desarrollo · proyectos desplegados`,
-      en: `+${inDevelopmentCount} in development · deployed projects`,
+      es: "Webs publicadas y prototipos",
+      en: "Published websites and prototypes",
     },
     // ancla interna: la prueba de esta cifra esta en la misma pagina
     href: "#projects",
   },
   {
-    value: { es: "3 años", en: "3 years" },
-    label: { es: "core team en Ethereum Bolivia", en: "on the Ethereum Bolivia core team" },
+    value: both("2023"),
+    label: { es: "en Ethereum Bolivia desde ese año", en: "with Ethereum Bolivia since then" },
     href: "https://www.linkedin.com/company/ethereumbo/",
   },
   {
     value: both("2026"),
-    label: { es: "builder en Stellar Elite Bolivia", en: "builder at Stellar Elite Bolivia" },
-    href: "https://www.linkedin.com/feed/update/urn:li:activity:7501454699527684096/",
+    label: { es: "programa de Stellar Elite completado", en: "Stellar Elite program completed" },
+    href: "#community",
   },
   {
     value: { es: "6ª ed.", en: "6th ed." },
@@ -287,12 +272,12 @@ export const proof: { value: T; label: T; href?: string }[] = [
 
 export const community: CommunityItem[] = [
   {
-    title: { es: "Builder seleccionado", en: "Selected builder" },
+    title: { es: "Programa de builders completado", en: "Builder program completed" },
     org: both("Stellar Elite Bolivia"),
-    period: { es: "2026 — actualidad", en: "2026 — present" },
+    period: both("2026"),
     detail: {
-      es: "Seleccionado para el programa de builders de Stellar en Bolivia. Ahí desarrollo proyectos sobre la red Stellar junto a mi equipo.",
-      en: "Selected for Stellar's builder program in Bolivia, where I develop projects on the Stellar network with my team.",
+      es: "Completé el programa y trabajé en prototipos sobre Stellar, además de participar en Kosmovia con mi equipo. Continúo aprendiendo y desarrollando estas ideas.",
+      en: "I completed the program and worked on Stellar prototypes, as well as contributing to Kosmovia with my team. I continue learning and developing these ideas.",
     },
     href: "https://www.linkedin.com/feed/update/urn:li:activity:7501454699527684096/",
   },
@@ -314,8 +299,8 @@ export const community: CommunityItem[] = [
     // ganaron enseñando airdrops y DeFi, no construyendo. La ultima frase es la
     // que las hace pertinentes — explican para quien son las herramientas.
     detail: {
-      es: "4.650 suscriptores en YouTube, 1.100 en el canal de Telegram, 700 en la comunidad y +900 en X. Airdrops, DeFi e inversión en cripto. De ahí salió la comunidad para la que después construí las herramientas.",
-      en: "4,650 YouTube subscribers, 1,100 on the Telegram channel, 700 in the community and 900+ on X. Airdrops, DeFi and crypto investing. That's where the community I later built the tools for came from.",
+      es: "Comparto contenido educativo sobre cripto y DeFi. El contacto con esa comunidad también me ayuda a encontrar ideas para herramientas y automatizaciones.",
+      en: "I share educational content about crypto and DeFi. Working with that community also helps me find ideas for tools and automation.",
     },
     href: socials.youtube,
   },
@@ -327,8 +312,8 @@ export const community: CommunityItem[] = [
     org: { es: "Cripto Conferencia — 6ª edición", en: "Cripto Conferencia — 6th edition" },
     period: { es: "La Paz, dic 2025", en: "La Paz, Dec 2025" },
     detail: {
-      es: "Expositor y tallerista en la conferencia cripto más grande de Bolivia.",
-      en: "Speaker and workshop lead at Bolivia's largest crypto conference.",
+      es: "Participé como expositor y tallerista de DeFi en esta edición de la conferencia.",
+      en: "I took part in this edition of the conference as a DeFi speaker and workshop lead.",
     },
     href: "https://criptoconferencia.net",
   },
@@ -346,21 +331,16 @@ export const community: CommunityItem[] = [
 export const stackLearning: string[] = ["Stellar", "Soroban"];
 
 export const howIWork: T[] = [
-  { es: "Vibe coding — IA para escribir el código", en: "Vibe coding — AI to write the code" },
-  { es: "Criterio propio para decidir qué construir", en: "My own judgment on what to build" },
+  { es: "Desarrollo con apoyo de herramientas de IA", en: "Development with the help of AI tools" },
+  { es: "Integración, pruebas y revisión del resultado", en: "Integration, testing and reviewing the result" },
   {
-    es: "Demo cuando alcanza con una demo; producción cuando no",
-    en: "A demo when a demo is enough; production when it isn't",
+    es: "Aprendizaje a partir de proyectos propios y de equipo",
+    en: "Learning through personal and team projects",
   },
 ];
 
 export const softSkills: T[] = [
-  { es: "Hiperenfoque", en: "Hyperfocus" },
-  { es: "Comunicación efectiva", en: "Effective communication" },
-  { es: "Resolución de problemas", en: "Problem solving" },
-  { es: "Pensamiento crítico", en: "Critical thinking" },
+  { es: "Aprendizaje autónomo", en: "Self-directed learning" },
+  { es: "Comunicación", en: "Communication" },
   { es: "Trabajo en equipo", en: "Teamwork" },
-  { es: "Versatilidad y aprendizaje rápido", en: "Versatility and fast learning" },
-  { es: "Autodidacta", en: "Self-taught" },
-  { es: "Integridad", en: "Integrity" },
 ];
