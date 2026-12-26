@@ -37,8 +37,8 @@ export const ui = {
   caseStudyClose: { es: "Ocultar el caso", en: "Hide the case" } satisfies T,
   contactTitle: { es: "Hablemos", en: "Let's talk" } satisfies T,
   contactBody: {
-    es: "Estoy disponible para desarrollar tu aplicación web o tu proyecto blockchain, colaboraciones, bounties y programas de builders. La forma más rápida de llegarme es por correo.",
-    en: "I'm available to build your web application or blockchain project, and for collaborations, bounties and builder programs. Email is the fastest way to reach me.",
+    es: "Estoy abierto a construir tu web, un sistema para tu negocio, un bot, una automatización o una aplicación con IA. También proyectos Web3, colaboraciones y programas de builders. La forma más rápida de llegarme es por correo.",
+    en: "I'm open to building your website, a system for your business, a bot, an automation or an AI application. Also Web3 projects, collaborations and builder programs. Email is the fastest way to reach me.",
   } satisfies T,
   contactWhatsAppHint: {
     es: "O escríbeme por WhatsApp con un mensaje listo:",

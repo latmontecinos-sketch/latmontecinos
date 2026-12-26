@@ -75,6 +75,16 @@ export const techGroups: { title: T; note: T; items: Tech[] }[] = [
     ],
   },
   {
+    title: { es: "Herramientas", en: "Tooling" },
+    note: { es: "Versiones, despliegue y bots", en: "Versions, deploys and bots" },
+    items: [
+      icon(siGit),
+      icon(siGithub, "GitHub", LIGHT_ON_CHIP),
+      icon(siVercel, "Vercel", LIGHT_ON_CHIP),
+      icon(siTelegram),
+    ],
+  },
+  {
     title: { es: "Web3", en: "Web3" },
     note: { es: "Contratos, bots y wallets en EVM y Stellar", en: "Contracts, bots and wallets on EVM and Stellar" },
     items: [
@@ -85,16 +95,6 @@ export const techGroups: { title: T; note: T; items: Tech[] }[] = [
       icon(siOpenzeppelin, "OpenZeppelin"),
       icon(siStellar),
       icon(siBnbchain),
-    ],
-  },
-  {
-    title: { es: "Herramientas", en: "Tooling" },
-    note: { es: "Versiones, despliegue y bots", en: "Versions, deploys and bots" },
-    items: [
-      icon(siGit),
-      icon(siGithub, "GitHub", LIGHT_ON_CHIP),
-      icon(siVercel, "Vercel", LIGHT_ON_CHIP),
-      icon(siTelegram),
     ],
   },
 ];

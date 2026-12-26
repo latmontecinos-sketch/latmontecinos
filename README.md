@@ -1,6 +1,6 @@
 # latmontecinos
 
-Portafolio personal de Alejandro Tintaya Montecinos: desarrollador Web3 y Full Stack en La Paz, Bolivia.
+Portafolio personal de Alejandro Tintaya Montecinos: desarrollador Full Stack (web, IA y Web3) en La Paz, Bolivia.
 
 **Sitio:** https://latmontecinos.vercel.app
 
@@ -27,8 +27,8 @@ Cada texto se escribe una vez por idioma:
 
 ```ts
 tagline: {
-  es: "Construyo productos DeFi…",
-  en: "I build DeFi products…",
+  es: "Construyo webs, sistemas internos…",
+  en: "I build websites, internal systems…",
 } satisfies T,
 ```
 

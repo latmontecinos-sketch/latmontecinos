@@ -37,13 +37,13 @@ export const SITE_URL = "https://latmontecinos.vercel.app";
 export const profile = {
   name: "Alejandro Tintaya Montecinos",
   role: {
-    es: "Desarrollador Web3 y Full Stack",
-    en: "Web3 & Full Stack Developer",
+    es: "Desarrollador Full Stack · Web, IA y Web3",
+    en: "Full Stack Developer · Web, AI and Web3",
   } satisfies T,
   location: both("La Paz, Bolivia"),
   tagline: {
-    es: "Construyo productos DeFi, herramientas para perps, bots y aplicaciones con IA. Trabajo en Stellar, BNB Chain, Base y otras redes EVM, y también hago webs y sistemas para marcas.",
-    en: "I build DeFi products, tools for perps, bots and AI applications. I work on Stellar, BNB Chain, Base and other EVM networks, and I also make websites and internal systems for brands.",
+    es: "Construyo webs, sistemas internos, automatizaciones, bots y aplicaciones con IA, para marcas, negocios y proyectos propios. También desarrollo en Web3: DeFi, perps y pagos.",
+    en: "I build websites, internal systems, automations, bots and AI applications for brands, businesses and my own projects. I also work in Web3: DeFi, perps and payments.",
   } satisfies T,
   email: "latmontecinos@gmail.com",
 };
@@ -83,22 +83,22 @@ export const contactIntents: { label: T; message: T }[] = [
 ];
 
 export const about: T = {
-  es: `Soy desarrollador Web3 y Full Stack. Construyo productos de punta a punta con React, Next.js y Node.js: herramientas para perps, bots, aplicaciones con IA y webs para marcas.
+  es: `Soy desarrollador Full Stack. Construyo productos de punta a punta con React, Next.js y Node.js: webs, sistemas internos, automatizaciones, bots y aplicaciones con IA.
 
-Vengo de años como usuario de cripto: DeFi, airdrops y trading. Muchas de mis herramientas nacen de ahí, de algo que yo mismo necesitaba y no encontraba.
-
-Trabajo en Stellar, BNB Chain, Base y otras redes EVM, y participo en hackathons. En 2026 completé el programa de builders de Stellar Elite Bolivia, donde construí con mi equipo Kosmovia.
+Trabajo con marcas y en proyectos propios. Parto del problema: qué hace falta ordenar, vender o automatizar, y qué herramienta lo resuelve sin complicarlo.
 
 Me apoyo en IA para escribir y revisar código. Yo decido qué construir, integro las piezas y compruebo que el resultado funcione.
 
+También desarrollo en Web3. Vengo de años como usuario de cripto y hoy construyo en Stellar, BNB Chain, Base y otras redes EVM, y participo en hackathons. En 2026 completé el programa de builders de Stellar Elite Bolivia, donde construí con mi equipo Kosmovia.
+
 Soy parte del core team de Ethereum Bolivia desde 2023, creo contenido y doy talleres y charlas sobre DeFi e IA aplicada. Mi formación en Ingeniería Química me dio la versatilidad para resolver problemas.`,
-  en: `I'm a Web3 and Full Stack developer. I build products end to end with React, Next.js and Node.js: tools for perps, bots, AI applications and websites for brands.
+  en: `I'm a Full Stack developer. I build products end to end with React, Next.js and Node.js: websites, internal systems, automations, bots and AI applications.
 
-I come from years as a crypto user: DeFi, airdrops and trading. Many of my tools start there, with something I needed myself and couldn't find.
-
-I work on Stellar, BNB Chain, Base and other EVM networks, and I take part in hackathons. In 2026 I completed the Stellar Elite Bolivia builder program, where I built Kosmovia with my team.
+I work with brands and on my own projects. I start from the problem: what needs to be organized, sold or automated, and which tool solves it without overcomplicating things.
 
 I use AI to help write and review code. I decide what to build, connect the pieces and check that the result works.
+
+I also work in Web3. I come from years as a crypto user, and today I build on Stellar, BNB Chain, Base and other EVM networks and take part in hackathons. In 2026 I completed the Stellar Elite Bolivia builder program, where I built Kosmovia with my team.
 
 I've been part of the Ethereum Bolivia core team since 2023, I create content, and I give workshops and talks on DeFi and applied AI. My Chemical Engineering background gave me the versatility to solve problems.`,
 };
@@ -152,6 +152,55 @@ export const projects: Project[] = [
     ],
   },
   {
+    name: "Ímpetu",
+    live: true,
+    summary: {
+      es: "Sitio de productos de proteína vegetal con catálogo, recetas, calculadora de proteína e información de entregas. Los pedidos se coordinan por WhatsApp.",
+      en: "A plant-protein product website with a catalog, recipes, a protein calculator and delivery information. Orders are arranged through WhatsApp.",
+    },
+    tags: ["Next.js", "React", "Tailwind"],
+    links: [
+      {
+        label: { es: "Ver sitio", en: "View website" },
+        href: "https://impetu-proteina-bol.vercel.app",
+      },
+      {
+        label: { es: "Documentación", en: "Documentation" },
+        href: "https://github.com/latmontecinos-sketch/impetu-docs",
+      },
+    ],
+  },
+  {
+    name: "AexApuntes",
+    live: true,
+    summary: {
+      es: "Convierte videos y transcripciones en apuntes de estudio con IA, exportables a HTML y PDF. Funciona en el navegador con las claves de API de cada usuario y los límites del servicio que utilice.",
+      en: "Turns videos and transcripts into AI-assisted study notes with HTML and PDF export. It runs in the browser using each user's API keys, subject to their service limits.",
+    },
+    tags: ["JavaScript", "Gemini API", "ffmpeg.wasm"],
+    links: [
+      {
+        label: { es: "Ver en vivo", en: "View live" },
+        href: "https://aexapuntes.vercel.app",
+      },
+    ],
+  },
+  {
+    name: "AexBOB",
+    live: true,
+    summary: {
+      es: "Comparador de cotizaciones de dólar digital a bolivianos. Reúne datos de plataformas, considera comisiones y muestra precios efectivos de compra y venta como referencia.",
+      en: "A comparator for digital-dollar exchange rates in Bolivian bolivianos. It brings together platform data, accounts for fees and displays indicative effective buy and sell prices.",
+    },
+    tags: ["TypeScript", "Next.js", "React"],
+    links: [
+      {
+        label: { es: "Ver en vivo", en: "View live" },
+        href: "https://aexbob.vercel.app",
+      },
+    ],
+  },
+  {
     name: "Aex Rebalancer",
     live: true,
     status: both("BNB Chain · testnet"),
@@ -184,55 +233,6 @@ export const projects: Project[] = [
       {
         label: { es: "Ver sitio", en: "View site" },
         href: "https://kosmovia.vercel.app",
-      },
-    ],
-  },
-  {
-    name: "AexBOB",
-    live: true,
-    summary: {
-      es: "Comparador de cotizaciones de dólar digital a bolivianos. Reúne datos de plataformas, considera comisiones y muestra precios efectivos de compra y venta como referencia.",
-      en: "A comparator for digital-dollar exchange rates in Bolivian bolivianos. It brings together platform data, accounts for fees and displays indicative effective buy and sell prices.",
-    },
-    tags: ["TypeScript", "Next.js", "React"],
-    links: [
-      {
-        label: { es: "Ver en vivo", en: "View live" },
-        href: "https://aexbob.vercel.app",
-      },
-    ],
-  },
-  {
-    name: "AexApuntes",
-    live: true,
-    summary: {
-      es: "Convierte videos y transcripciones en apuntes de estudio con IA, exportables a HTML y PDF. Funciona en el navegador con las claves de API de cada usuario y los límites del servicio que utilice.",
-      en: "Turns videos and transcripts into AI-assisted study notes with HTML and PDF export. It runs in the browser using each user's API keys, subject to their service limits.",
-    },
-    tags: ["JavaScript", "Gemini API", "ffmpeg.wasm"],
-    links: [
-      {
-        label: { es: "Ver en vivo", en: "View live" },
-        href: "https://aexapuntes.vercel.app",
-      },
-    ],
-  },
-  {
-    name: "Ímpetu",
-    live: true,
-    summary: {
-      es: "Sitio de productos de proteína vegetal con catálogo, recetas, calculadora de proteína e información de entregas. Los pedidos se coordinan por WhatsApp.",
-      en: "A plant-protein product website with a catalog, recipes, a protein calculator and delivery information. Orders are arranged through WhatsApp.",
-    },
-    tags: ["Next.js", "React", "Tailwind"],
-    links: [
-      {
-        label: { es: "Ver sitio", en: "View website" },
-        href: "https://impetu-proteina-bol.vercel.app",
-      },
-      {
-        label: { es: "Documentación", en: "Documentation" },
-        href: "https://github.com/latmontecinos-sketch/impetu-docs",
       },
     ],
   },
@@ -274,6 +274,39 @@ export const projects: Project[] = [
 
 export const inProgress: InProgress[] = [
   {
+    name: { es: "Sistema interno de Ímpetu", en: "Ímpetu internal system" },
+    what: {
+      es: "Aplicación para llevar los pedidos, el inventario, la producción y los gastos de la marca en un solo lugar.",
+      en: "An application to manage the brand's orders, inventory, production and expenses in one place.",
+    },
+    how: {
+      es: "React y TypeScript, con una API en Hono y una base de datos SQL.",
+      en: "React and TypeScript, with a Hono API and a SQL database.",
+    },
+  },
+  {
+    name: both("Cerdovid"),
+    what: {
+      es: "Web para una marca boliviana de manteca de cerdo artesanal, con productos, recetas, puntos de entrega y un pedido que se envía por WhatsApp.",
+      en: "A website for a Bolivian artisanal lard brand, with products, recipes, delivery points and an order that is sent through WhatsApp.",
+    },
+    how: {
+      es: "Next.js, React y Tailwind, sin base de datos: el pedido se guarda en el navegador. La pruebo en tamaños de celular y reviso su accesibilidad.",
+      en: "Next.js, React and Tailwind, with no database: the order is stored in the browser. I test it at phone sizes and check its accessibility.",
+    },
+  },
+  {
+    name: { es: "Estudio de video con IA", en: "AI video studio" },
+    what: {
+      es: "Lleva un video corto de la idea a la exportación: guion, voz, animación y subtítulos.",
+      en: "Takes a short video from idea to export: script, voice, animation and subtitles.",
+    },
+    how: {
+      es: "Python y JavaScript en mi propia computadora, con modelos de voz de código abierto y Claude para los guiones.",
+      en: "Python and JavaScript on my own computer, with open-source voice models and Claude for the scripts.",
+    },
+  },
+  {
     name: both("Aexoneer"),
     what: {
       es: "Panel para el arbitraje de comisiones entre perps. Compara precios y pagos de funding de cuatro exchanges y simula posiciones emparejadas: comprar en uno y vender en otro.",
@@ -304,39 +337,6 @@ export const inProgress: InProgress[] = [
     how: {
       es: "Next.js, PostgreSQL y Telegraf, con revisiones programadas y un registro de cada señal para medir si la estrategia sirve.",
       en: "Next.js, PostgreSQL and Telegraf, with scheduled checks and a log of every signal to measure whether the strategy works.",
-    },
-  },
-  {
-    name: both("Cerdovid"),
-    what: {
-      es: "Web para una marca boliviana de manteca de cerdo artesanal, con productos, recetas, puntos de entrega y un pedido que se envía por WhatsApp.",
-      en: "A website for a Bolivian artisanal lard brand, with products, recipes, delivery points and an order that is sent through WhatsApp.",
-    },
-    how: {
-      es: "Next.js, React y Tailwind, sin base de datos: el pedido se guarda en el navegador. La pruebo en tamaños de celular y reviso su accesibilidad.",
-      en: "Next.js, React and Tailwind, with no database: the order is stored in the browser. I test it at phone sizes and check its accessibility.",
-    },
-  },
-  {
-    name: { es: "Sistema interno de Ímpetu", en: "Ímpetu internal system" },
-    what: {
-      es: "Aplicación para llevar los pedidos, el inventario, la producción y los gastos de la marca en un solo lugar.",
-      en: "An application to manage the brand's orders, inventory, production and expenses in one place.",
-    },
-    how: {
-      es: "React y TypeScript, con una API en Hono y una base de datos SQL.",
-      en: "React and TypeScript, with a Hono API and a SQL database.",
-    },
-  },
-  {
-    name: { es: "Estudio de video con IA", en: "AI video studio" },
-    what: {
-      es: "Lleva un video corto de la idea a la exportación: guion, voz, animación y subtítulos.",
-      en: "Takes a short video from idea to export: script, voice, animation and subtitles.",
-    },
-    how: {
-      es: "Python y JavaScript en mi propia computadora, con modelos de voz de código abierto y Claude para los guiones.",
-      en: "Python and JavaScript on my own computer, with open-source voice models and Claude for the scripts.",
     },
   },
 ];
@@ -456,7 +456,12 @@ export const howIWork: T[] = [
 ];
 
 export const softSkills: T[] = [
-  { es: "Aprendizaje autónomo", en: "Self-directed learning" },
+  { es: "Liderazgo", en: "Leadership" },
+  { es: "Ética profesional", en: "Professional ethics" },
   { es: "Comunicación", en: "Communication" },
   { es: "Trabajo en equipo", en: "Teamwork" },
+  { es: "Resolución de problemas", en: "Problem solving" },
+  { es: "Pensamiento crítico", en: "Critical thinking" },
+  { es: "Versatilidad", en: "Versatility" },
+  { es: "Aprendizaje autónomo", en: "Self-directed learning" },
 ];
