@@ -29,7 +29,7 @@ const pageTitle = `${profile.name} — ${profile.role.es}`;
 // Es lo que se lee en Google y al compartir el enlace, asi que sigue al
 // tagline: primero el oficio, despues el terreno donde hay profundidad.
 const description =
-  "Desarrollador de aplicaciones web, blockchain e IA en La Paz, Bolivia. Construyo plataformas, bots, herramientas con IA y proyectos con pagos y activos digitales. Core team de Ethereum Bolivia.";
+  "Desarrollador Web3 y Full Stack en La Paz, Bolivia. Construyo productos DeFi, herramientas para perps, bots y aplicaciones con IA en Stellar, BNB Chain, Base y otras redes EVM. Core team de Ethereum Bolivia.";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_URL),
@@ -44,6 +44,8 @@ export const metadata: Metadata = {
     "TypeScript",
     "React",
     "Next.js",
+    "Web3",
+    "DeFi",
     "blockchain",
     "IA",
     "Stellar",

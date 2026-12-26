@@ -8,6 +8,7 @@ import {
   community,
   contactIntents,
   howIWork,
+  inProgress,
   profile,
   projects,
   proof,
@@ -224,8 +225,7 @@ function ProjectMeta({ project }: { project: Project }) {
 }
 
 export function Projects() {
-  // El primero es el proyecto ancla: está vivo y se puede probar, así que se
-  // lleva la captura y el ancho completo.
+  // El primero es el proyecto ancla: se lleva la captura y el ancho completo.
   const [featured, ...rest] = projects;
 
   return (
@@ -287,6 +287,33 @@ export function Projects() {
               <Tr value={project.summary} />
             </p>
             <ProjectMeta project={project} />
+          </li>
+        ))}
+      </ul>
+
+      <h3 className="mt-12 font-display text-xl font-semibold text-text">
+        <Tr value={ui.inProgressTitle} />
+      </h3>
+      <p className="mt-1.5 text-sm text-muted">
+        <Tr value={ui.inProgressNote} />
+      </p>
+      <ul className="mt-5 divide-y divide-border border-y border-border">
+        {inProgress.map((item) => (
+          <li key={item.name.es} className="grid gap-2 py-5 sm:grid-cols-[10rem_1fr] sm:gap-6">
+            <h4 className="font-medium text-text">
+              <Tr value={item.name} />
+            </h4>
+            <div className="max-w-2xl text-sm leading-relaxed text-muted">
+              <p>
+                <Tr value={item.what} />
+              </p>
+              <p className="mt-2">
+                <span className="font-medium text-text">
+                  <Tr value={ui.inProgressHow} />:
+                </span>{" "}
+                <Tr value={item.how} />
+              </p>
+            </div>
           </li>
         ))}
       </ul>

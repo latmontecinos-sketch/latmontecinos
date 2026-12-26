@@ -1,4 +1,5 @@
 import {
+  siBnbchain,
   siGit,
   siGithub,
   siEthereum,
@@ -8,6 +9,7 @@ import {
   siNodedotjs,
   siPostgresql,
   siReact,
+  siRust,
   siOpenzeppelin,
   siSolidity,
   siStellar,
@@ -47,8 +49,11 @@ const icon = (
 export const techGroups: { title: T; note: T; items: Tech[] }[] = [
   {
     title: { es: "Lenguajes", en: "Languages" },
-    note: { es: "La base de todo lo que construyo", en: "The base of everything I build" },
-    items: [icon(siTypescript), icon(siJavascript)],
+    note: {
+      es: "TypeScript y JavaScript a diario; Rust para contratos en Stellar",
+      en: "TypeScript and JavaScript daily; Rust for Stellar contracts",
+    },
+    items: [icon(siTypescript), icon(siJavascript), icon(siRust, "Rust", LIGHT_ON_CHIP)],
   },
   {
     title: { es: "Frontend", en: "Frontend" },
@@ -71,7 +76,7 @@ export const techGroups: { title: T; note: T; items: Tech[] }[] = [
   },
   {
     title: { es: "Web3", en: "Web3" },
-    note: { es: "Contratos, bots y wallets sobre EVM", en: "Contracts, bots and wallets on EVM" },
+    note: { es: "Contratos, bots y wallets en EVM y Stellar", en: "Contracts, bots and wallets on EVM and Stellar" },
     items: [
       icon(siEthereum, "EVM", LIGHT_ON_CHIP),
       // #363636 y #2535A0 sobre la ficha oscura quedan por debajo de 2:1
@@ -79,6 +84,7 @@ export const techGroups: { title: T; note: T; items: Tech[] }[] = [
       icon(siEthers, "ethers.js", LIGHT_ON_CHIP),
       icon(siOpenzeppelin, "OpenZeppelin"),
       icon(siStellar),
+      icon(siBnbchain),
     ],
   },
   {

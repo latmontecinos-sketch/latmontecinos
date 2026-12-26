@@ -1,6 +1,6 @@
 # latmontecinos
 
-Portafolio personal de Alejandro Tintaya Montecinos: desarrollador de aplicaciones web, blockchain e IA en La Paz, Bolivia.
+Portafolio personal de Alejandro Tintaya Montecinos: desarrollador Web3 y Full Stack en La Paz, Bolivia.
 
 **Sitio:** https://latmontecinos.vercel.app
 
@@ -27,12 +27,12 @@ Cada texto se escribe una vez por idioma:
 
 ```ts
 tagline: {
-  es: "Construyo aplicaciones web completas…",
-  en: "I build complete web applications…",
+  es: "Construyo productos DeFi…",
+  en: "I build DeFi products…",
 } satisfies T,
 ```
 
-Para agregar un proyecto, se suma un objeto a `projects`; con `live: true` cuenta en la cifra «en vivo» del inicio y con `status` en «en desarrollo». Para una charla o evento, uno a `community`.
+Para agregar un proyecto, se suma un objeto a `projects`; con `live: true` cuenta en la cifra «en línea» del inicio. Lo que está en curso va en `inProgress`: qué es y cómo se construye, sin enlaces. Para una charla o evento, uno a `community`.
 
 ## Cómo funciona el idioma
 
