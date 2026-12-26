@@ -105,52 +105,49 @@ I've been part of the Ethereum Bolivia core team since 2023, I create content, a
 
 export const projects: Project[] = [
   {
-    name: "Aexbitrage",
+    name: "Entrena tu IA",
+    live: true,
     summary: {
-      es: "Compara el costo real de operar en 14 exchanges de futuros perpetuos: comisión, slippage y funding. También busca oportunidades de arbitraje entre ellos. Es de solo lectura: no ejecuta órdenes.",
-      en: "Compares the real cost of trading across 14 perpetual futures exchanges: fees, slippage and funding. It also looks for arbitrage opportunities between them. Read-only: it does not place orders.",
+      es: "Guía en español sobre el trabajo de grabar tareas cotidianas en video para entrenar modelos de IA y robots. Compara plataformas y tarifas según el país y la tarea.",
+      en: "A guide in Spanish to the work of filming everyday tasks to train AI models and robots. It compares platforms and rates by country and task.",
     },
-    tags: ["TypeScript", "Next.js", "Tailwind"],
+    tags: ["JavaScript", "HTML", "CSS"],
     image: {
-      src: "/aexbitrage.png",
+      src: "/entrenatuia.png",
       alt: {
-        es: "Captura de Aexbitrage: comparación de comisiones, slippage y funding.",
-        en: "Aexbitrage screenshot: comparison of fees, slippage and funding.",
+        es: "Inicio de Entrena tu IA: calculadora de ingresos estimados según el tiempo disponible.",
+        en: "Entrena tu IA home page: a calculator of estimated earnings by available time.",
       },
-      width: 1280,
-      height: 800,
+      width: 1600,
+      height: 1000,
     },
     caseStudy: [
       {
-        heading: { es: "Por qué existe", en: "Why it exists" },
+        heading: { es: "Qué resuelve", en: "What it solves" },
         body: {
-          es: "Operando me topé con una necesidad concreta: saber dónde convenía entrar de verdad, contando comisión, slippage y funding, no solo la comisión que cada exchange publica. No encontré con qué hacerlo rápido, así que lo construí — primero para mí, después para la comunidad de Telegram con la que ya venía siguiendo estos temas.",
-          en: "Trading, I ran into a concrete need: knowing where it actually pays to enter once you count fees, slippage and funding — not just the fee each exchange advertises. I couldn't find a quick way to do it, so I built one: first for myself, then for the Telegram community I'd already been following these markets with.",
+          es: "Cada plataforma paga distinto según el país, la tarea y el idioma. La guía junta esa información en español y muestra qué conviene en cada caso, cómo empezar y cómo se cobra.",
+          en: "Each platform pays differently depending on country, task and language. The guide brings that information together in Spanish and shows what suits each case, how to start and how payment works.",
         },
       },
       {
-        heading: { es: "Lo más difícil", en: "The hard part" },
+        heading: { es: "Cómo lo construyo", en: "How I build it" },
         body: {
-          es: "Integrar fuentes con APIs, formatos y límites distintos, y normalizar sus datos para poder compararlos. El proyecto me permitió practicar integración de servicios y tratamiento de errores.",
-          en: "Integrating sources with different APIs, formats and limits, and normalizing their data for comparison. The project gave me practice in service integration and error handling.",
+          es: "HTML, CSS y JavaScript sin dependencias ni compilación. Las tarifas y las reglas por país viven en archivos de datos, así que actualizar una no obliga a tocar las páginas.",
+          en: "HTML, CSS and JavaScript with no dependencies or build step. Rates and country rules live in data files, so updating one doesn't mean editing the pages.",
         },
       },
       {
-        heading: { es: "En qué quedó", en: "Where it stands" },
+        heading: { es: "Qué tener en cuenta", en: "Worth knowing" },
         body: {
-          es: "Funciona con datos en vivo y cubre 176 activos, entre cripto y acciones apalancadas. El código es público.",
-          en: "It runs on live data and covers 176 assets, from crypto to leveraged equities. The code is public.",
+          es: "Es un sitio independiente con enlaces de referido. Los montos son estimaciones a partir de las tarifas de cada plataforma, no ingresos garantizados.",
+          en: "It is an independent site with referral links. The amounts are estimates based on each platform's rates, not guaranteed income.",
         },
       },
     ],
     links: [
       {
-        label: { es: "Ver captura", en: "View screenshot" },
-        href: "/aexbitrage.png",
-      },
-      {
-        label: both("GitHub"),
-        href: "https://github.com/latmontecinos-sketch/aexbitrage",
+        label: { es: "Ver en vivo", en: "View live" },
+        href: "https://entrenatuia.vercel.app",
       },
     ],
   },
@@ -258,6 +255,21 @@ export const projects: Project[] = [
       },
     ],
   },
+  {
+    name: "Aexbitrage",
+    status: { es: "Inactivo", en: "Inactive" },
+    summary: {
+      es: "Comparador del costo real de operar en 14 exchanges de futuros perpetuos: comisión, slippage y funding. Ya no está activo; el código sigue público.",
+      en: "A comparator of the real cost of trading across 14 perpetual futures exchanges: fees, slippage and funding. It is no longer active; the code remains public.",
+    },
+    tags: ["TypeScript", "Next.js", "Perps"],
+    links: [
+      {
+        label: both("GitHub"),
+        href: "https://github.com/latmontecinos-sketch/aexbitrage",
+      },
+    ],
+  },
 ];
 
 export const inProgress: InProgress[] = [
@@ -325,17 +337,6 @@ export const inProgress: InProgress[] = [
     how: {
       es: "Python y JavaScript en mi propia computadora, con modelos de voz de código abierto y Claude para los guiones.",
       en: "Python and JavaScript on my own computer, with open-source voice models and Claude for the scripts.",
-    },
-  },
-  {
-    name: { es: "Entrena tu IA", en: "Train your AI" },
-    what: {
-      es: "Guía en español sobre el trabajo de grabar tareas cotidianas en video para entrenar modelos de IA, con calculadoras por tipo de tarea.",
-      en: "A guide in Spanish to the work of filming everyday tasks to train AI models, with calculators for each type of task.",
-    },
-    how: {
-      es: "HTML, CSS y JavaScript sin dependencias, con las tarifas en archivos de datos fáciles de actualizar.",
-      en: "HTML, CSS and JavaScript with no dependencies, with the rates kept in data files so they are easy to update.",
     },
   },
 ];
